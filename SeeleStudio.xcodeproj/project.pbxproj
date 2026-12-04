@@ -12,7 +12,6 @@
   A10000000000000000000006 = {isa = PBXBuildFile; fileRef = A10000000000000000000016; };
   A10000000000000000000007 = {isa = PBXBuildFile; fileRef = A10000000000000000000017; };
   A10000000000000000000008 = {isa = PBXBuildFile; fileRef = A10000000000000000000010; };
-  A10000000000000000000008 = {isa = PBXBuildFile; fileRef = A10000000000000000000018; };
   A10000000000000000000009 = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = SeeleStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
   A10000000000000000000010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeleStudioApp.swift; sourceTree = "<group>"; };
   A10000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
