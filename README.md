@@ -1,11 +1,29 @@
-<div align="center">
+# Seele Studio — iOS
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An independent SwiftUI music-player implementation created as a portfolio engineering project. This is **not an official Seele release** and is not affiliated with the maintainers of Seele Music.
 
-  <h1>Built with AI Studio</h2>
+## Current features
+- Native SwiftUI interface with a dark, adaptive layout.
+- Import local audio files through the iOS document picker.
+- Local audio playback using AVFoundation.
+- Search by track title and artist.
+- Favorites library.
+- Mini-player with play/pause, progress seeking, elapsed time and duration.
+- GitHub Actions workflow for building on a macOS runner.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Requirements
+- Xcode 15 or newer
+- iOS 17.0+
+- macOS runner for building the iOS target
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Open the project
+Open `SeeleStudio.xcodeproj` in Xcode and run the `SeeleStudio` scheme on an iPhone simulator or connected device.
 
-</div>
+## Build in CI
+The workflow at `.github/workflows/ios-build.yml` builds the project for the iOS Simulator on pushes, pull requests, and manual dispatches.
+
+## Scope and next engineering steps
+This version is a working local-library player foundation. It does not yet connect to Seele Music's backend, stream YouTube/SoundCloud content, synchronize accounts, or implement subscriptions. Those integrations require maintainer-approved API contracts and platform-policy review.
+
+## Credits and provenance
+The app source in this repository is an original implementation. It does not copy source files from Luma or the Seele Music repository. The project is intended for technical evaluation and portfolio discussion.
